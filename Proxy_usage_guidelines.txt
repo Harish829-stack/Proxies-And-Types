@@ -1,0 +1,7 @@
+one thing we should keep in mind when calling proxy contract->
+
+
+the proxy contract should be called with implementaion abi and proxy's address
+
+and the proxy storage should be desgined carefully beacuase proxy and it's implementaion used ,share the same storage as implementaion holds only logic and it can 
+overwrite the proxys' storage.
